@@ -56,6 +56,14 @@ checkSignIn()
     </RouterLink>
   </nav>
   <TheLoading :show="showLoading" />
+  <footer>
+    <a
+      href="https://prealyse.com/terms"
+      target="_blank"
+    >
+      Terms & Privacy
+    </a>
+  </footer>
 </template>
 
 <style>
@@ -208,6 +216,12 @@ input[type=checkbox]:checked:disabled::after {
   background-position: center;
   background-repeat: no-repeat;
   vertical-align: top;
+}
+
+footer {
+  text-align: center;
+  margin-top: 1em;
+  padding: 1em;
 }
 
 @media (min-width: 1080px) {
