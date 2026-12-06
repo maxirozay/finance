@@ -9,7 +9,7 @@
     "lint": "eslint . --ext .vue,.js,.jsx,.cjs,.mjs --fix --ignore-path .gitignore"
   },
   "dependencies": {
-    "firebase": "^10.13.0",
+    "firebase": "^13.4.0",
     "pinia": "^2.2.2",
     "vue": "^3.5.2",
     "vue-router": "^4.0.16"
